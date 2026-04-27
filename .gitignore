@@ -1,0 +1,14 @@
+# Segurança — nunca enviar esses arquivos
+.env
+*.env
+
+# Dados pessoais
+dados/
+resultados/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
